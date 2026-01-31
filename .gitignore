@@ -1,15 +1,15 @@
 # data/
-data/images/
-data/masks/
-data/train_images_512/
-data/train_masks_512/
-data/masks_resized/
-DISTRIBUTION_GUIDE.md
+# data/images/
+# data/masks/
+# data/train_images_512/
+# data/train_masks_512/
+# data/masks_resized/
+# DISTRIBUTION_GUIDE.md
 
 # results/
-results/
-*.pth
-*.pt
+# results/
+# *.pth
+# *.pt
 
 # Python
 __pycache__/
@@ -22,8 +22,8 @@ dist/
 build/
 
 # Logs
-*.log
-training_log.txt
+# *.log
+# training_log.txt
 
 # IDE
 .vscode/
